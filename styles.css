@@ -200,3 +200,10 @@ td.num { font-weight: 800; white-space: nowrap; font-variant-numeric: tabular-nu
   .stat-row, .gallery.two, .gallery.wide-narrow, .reel-wrap { grid-template-columns: 1fr; }
   .reel-wrap video { max-width: 360px; }
 }
+
+/* Entrada destacada en el inicio */
+.card.featured { grid-column: 1 / -1; flex-direction: row; }
+.card.featured img { width: 50%; aspect-ratio: auto; min-height: 280px; }
+.card.featured .card-body { justify-content: center; padding: 28px 32px; }
+.card.featured h3 { font-size: 32px; }
+@media (max-width: 720px) { .card.featured { flex-direction: column; } .card.featured img { width: 100%; min-height: 0; aspect-ratio: 16 / 10; } }
